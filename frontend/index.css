@@ -5,6 +5,8 @@
   border-radius: 20px;
   overflow: hidden;
   background-color: #f1f1f1;
+  margin-top: 20px;
+  margin-left: 37vw;
 
 }
 button{
@@ -25,9 +27,20 @@ button{
   border-radius: 15px;
 }
 body{
-  display:flex;
-  justify-content:center;
-  align-items:center;
+  margin:0;
   height:100vh;
   background-color: #888484;
+}
+#navbar{
+  border: 2px solid black;
+  width: 100vw;
+  text-align: center;
+  background-color:burlywood;
+  padding: 10px;
+  color:blue;
+}
+#navbar a{
+  text-decoration: none;
+  padding: 10px;
+  font-size: 20px;
 }
